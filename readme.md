@@ -3,6 +3,15 @@
 Implement an expense tracking app.
 You need to implement 2 collections with 5 endpoints each.
 
+## Live Demo
+
+Production API:
+https://node-accounting-app-prisma.onrender.com
+
+Available endpoints:
+- `/users`
+- `/expenses`
+
 ## Business requirements
 They are well-described in a [documentation](https://app.swaggerhub.com/apis/YURIIHOLIUK_1/Accounting-App/1.0.0)
 <details>
